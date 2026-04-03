@@ -114,5 +114,5 @@ This project analyzes BlinkIt’s historical sales data to derive actionable ins
 
 ## 📌 Author & Contact
 📌 **Author:** Rishabh Jha 
-🔗 **GitHub Repo:** [BlinkIt-Analytics](https://github.com/KrishChopra69/BlinkIt-Analytics)  
+🔗 **GitHub Repo:** [BlinkIt-Analytics](https://github.com/rishabhjha2004/BlinkIt-Analytics)  
 📧 **Email:** rjha28041@gmail.com
